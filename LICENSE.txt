@@ -1,0 +1,49 @@
+Copyright (c) 2026 Qais Qasem. All rights reserved.
+https://qais-qasem.github.io
+
+بالعربي
+
+تصميم هذا الموقع وشكله ونصوصه وكوده وصوره وفيديوهاته، واسم Qiyas.ai وشعاره، محفوظة لقيس قاسم.
+
+مسموح:
+- تتصفح الموقع وتشارك رابطه.
+- تقرأ الكود لتتعلم منه.
+- تقتبس جزءاً قصيراً مع ذكر الاسم والرابط.
+
+يحتاج إذناً مكتوباً مني قبله:
+- نسخ التصميم أو الشكل أو الكود، كاملاً أو بعد تعديله، في موقع آخر.
+- بيعه أو تقديمه كقالب أو كعمل من صنعك.
+- استخدام صوري أو فيديوهاتي أو نصوصي أو الشعار.
+
+أسماء العملاء وشعاراتهم وفيديوهاتهم ملك لأصحابها، وهي معروضة هنا كنماذج من شغلي.
+
+
+English
+
+The design, look, text, code, photos and videos of this site, and the Qiyas.ai name and
+logo, belong to Qais Qasem.
+
+You may:
+- browse the site and share its link;
+- read the code to learn from it;
+- quote a short part with my name and a link.
+
+You need my written permission first to:
+- copy the design, look or code, whole or adapted, into another site;
+- sell it, or offer it as a template or as your own work;
+- use my photos, videos, text or logo.
+
+Client names, logos and videos belong to their owners and are shown as samples of my work.
+
+This repository is public so that GitHub Pages can serve it. GitHub's terms let other
+users view and fork it on GitHub. No other permission is given.
+
+The site is provided as is, without any warranty.
+
+
+Parts made by others, each under its own licence
+
+- GSAP and ScrollTrigger: GreenSock standard licence, https://gsap.com/standard-license
+- Rubik: SIL Open Font License 1.1, assets/fonts/OFL-Rubik.txt
+- Playpen Sans Arabic: SIL Open Font License 1.1, assets/fonts/OFL-Playpen.txt
+- Brand icons from Simple Icons: CC0 1.0, https://simpleicons.org
