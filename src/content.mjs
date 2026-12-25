@@ -132,12 +132,18 @@ export const T = {
   'svc.5.go': ['أرقام صفحتي وقراراتها', 'My page’s numbers and decisions'],
 
   // ───────── clients
-  'cl.h': ['عيادة وشحن وعناية بالبشرة.', 'A clinic, a courier, a skincare brand.'],
+  'cl.h': ['ليزر وأسنان وشحن وعناية بالبشرة.', 'A laser centre, a clinic, a courier, a skincare brand.'],
   'cl.p': [
-    'ثلاثة عملاء في فلسطين، وكل واحد من عالم مختلف. أغيّر الأسلوب على مقاس الجمهور، لذلك أشتغل مع أي بزنس وأي نوع محتوى، داخل فلسطين وخارجها.',
-    'Three clients in Palestine, each from a different world. I fit the style to the audience, so I work with any business and any type of content, in Palestine or abroad.',
+    'أربعة عملاء في فلسطين، وكل واحد من عالم مختلف. أغيّر الأسلوب على مقاس الجمهور، لذلك أشتغل مع أي بزنس وأي نوع محتوى، داخل فلسطين وخارجها.',
+    'Four clients in Palestine, each from a different world. I fit the style to the audience, so I work with any business and any type of content, in Palestine or abroad.',
   ],
   'cl.play': ['شغّل الفيديو كاملاً مع الصوت', 'Play the full video with sound'],
+  'cl.0.n': ['Emy Laser', 'Emy Laser'],
+  'cl.0.f': ['تدريب ليزر وتجميل، طولكرم', 'Laser and beauty training, Tulkarm'],
+  'cl.0.p': [
+    'يبدأ بسؤال من أول ثانية: هل يعلّمك ChatGPT الليزر؟ ردوده تفتح في فقاعات، وأنواع الشعر والجلد تُرسم وهي تعدّها، بألوان شعارهم.',
+    'It opens on a question: can ChatGPT teach you laser? Its replies open in bubbles, and hair and skin types are drawn as she lists them, in the colours of their logo.',
+  ],
   'cl.1.n': ['Affinity Clinics', 'Affinity Clinics'],
   'cl.1.f': ['عيادة أسنان، رام الله', 'Dental clinic, Ramallah'],
   'cl.1.p': [

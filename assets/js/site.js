@@ -630,7 +630,7 @@
       if (wide) {
         gsap.timeline({ scrollTrigger: { trigger: '.cl-row', start: 'top 74%', once: true }, defaults: { duration: 0.75, ease: 'power4.out', stagger: 0.1, clearProps: 'all' } })
           .from('.cl-card', { y: 56, opacity: 0 }, 0)
-          .from('.cl-card .photo, .empty', { rotation: (i) => [4, -4, 3, -4][i] }, 0);
+          .from('.cl-card .photo, .empty', { rotation: (i) => [4, -4, 3, -4, 1][i] }, 0);
         gsap.fromTo('.shotp-2', { y: 70 }, { y: -30, ease: 'none', scrollTrigger: { trigger: '.p1', start: 'top bottom', end: 'bottom top', scrub: 0.4 } });
       }
     });
