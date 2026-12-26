@@ -419,7 +419,7 @@
   watch();
 
   /* ───────── see more: the strip opens the rest of its section where it stands ───────── */
-  const settleRows = () => { if (window.ScrollTrigger) ScrollTrigger.refresh(true); onScroll(); };
+  const settleRows = () => { if (window.ScrollTrigger) ScrollTrigger.refresh(true); strips.forEach((f) => f()); onScroll(); };
   const rise = (els) => { if (!calm) els.forEach((e, i) => e.animate([{ opacity: 0, transform: 'translateY(22px)' }, { opacity: 1, transform: 'none' }], { duration: 460, delay: Math.min(i, 5) * 55, easing: 'cubic-bezier(.23,1,.32,1)', fill: 'backwards' })); };
   $$('.more').forEach((b) => b.addEventListener('click', () => {
     const f = b.closest('.fold,.fold-s'), open = !f.classList.contains('open'), y = b.getBoundingClientRect().top;
@@ -448,8 +448,8 @@
   tell(); small.addEventListener('change', tell);
 
   /* rows that swipe get a short ruler: its red teeth show how much of the row you have seen */
-  const strips = ['.cl-row', '.pr-row', '.covers ul'].map((q) => {
-    const row = $(q), sw = d.createElement('div'), bits = Array.from({ length: 26 }, () => d.createElement('i'));
+  const strips = $$('.cl-row, .pr-row, .covers ul').map((row) => {
+    const sw = d.createElement('div'), bits = Array.from({ length: 26 }, () => d.createElement('i'));
     sw.className = 'sw'; sw.setAttribute('aria-hidden', 'true'); sw.append(...bits); row.after(sw);
     let was = -1, busy = false;
     const draw2 = () => {
@@ -628,9 +628,9 @@
         { x: 0, rotation: 0, ease: 'none', scrollTrigger: { trigger: '.qi', start: 'top 88%', end: wide ? 'top 12%' : 'top 40%', scrub: 0.5, invalidateOnRefresh: true } });
       // each print comes up together with its own caption, so nothing crosses a line of text
       if (wide) {
-        gsap.timeline({ scrollTrigger: { trigger: '.cl-row', start: 'top 74%', once: true }, defaults: { duration: 0.75, ease: 'power4.out', stagger: 0.1, clearProps: 'all' } })
-          .from('.cl-card', { y: 56, opacity: 0 }, 0)
-          .from('.cl-card .photo, .empty', { rotation: (i) => [4, -4, 3, -4, 1][i] }, 0);
+        gsap.timeline({ scrollTrigger: { trigger: '.cl-main', start: 'top 74%', once: true }, defaults: { duration: 0.75, ease: 'power4.out', stagger: 0.1, clearProps: 'all' } })
+          .from('.cl-main .cl-card', { y: 56, opacity: 0 }, 0)
+          .from('.cl-main .photo, .empty', { rotation: (i) => [4, -4, 3, -4, 1][i] }, 0);
         gsap.fromTo('.shotp-2', { y: 70 }, { y: -30, ease: 'none', scrollTrigger: { trigger: '.p1', start: 'top bottom', end: 'bottom top', scrub: 0.4 } });
       }
     });

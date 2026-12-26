@@ -168,9 +168,9 @@ export function page(lang, build) {
 </section>
 
 <section class="cl" id="clients">
-  <div class="wrap">
+  <div class="wrap fold">
     <div class="cl-head">${t('h2', 'cl.h')}${t('p', 'cl.p', 'class="lead"')}</div>
-    <ul class="cl-row">${client(0, 'emy-laser')}${client(1, 'affinity')}${client(2, 'triple-noon')}${client(3, 'tersus')}
+    <ul class="cl-row cl-main">${client(0, 'emy-laser')}${client(1, 'affinity')}${client(2, 'triple-noon')}${client(3, 'tersus')}
         <li class="cl-card cl-you">
           <a class="empty" ${chat(LINKS.wa972)}>
             ${t('strong', 'cl.4.h')}
@@ -179,6 +179,12 @@ export function page(lang, build) {
           </a>
         </li>
     </ul>
+    <div class="cl-more x">
+      <div class="cl-note">${t('h3', 'cl.m.h')}${t('p', 'cl.m.p')}</div>
+      <ul class="cl-row">${client(5, 'emy-offer')}${client(6, 'emy-consultation')}${client(7, 'emy-packages')}
+      </ul>
+    </div>
+    ${more('more.cl')}
     ${still('clients')}
   </div>
 </section>

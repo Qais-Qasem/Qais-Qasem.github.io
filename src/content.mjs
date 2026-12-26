@@ -45,6 +45,7 @@ export const T = {
   // ───────── what each "see more" strip opens
   'more.less': ['إظهار أقل', 'Show less'],
   'more.ed': ['انظر المزيد: أرقام المونتاج والريل كامل', 'See more: the edit’s numbers and the full reel'],
+  'more.cl': ['انظر المزيد: 3 ريلات أخرى لـ Emy Laser', 'See more: 3 more reels for Emy Laser'],
   'more.mw': ['انظر المزيد: ما نقلته إلى المونتاج والبوت', 'See more: what I carried into editing and bots'],
   'more.fm': ['انظر المزيد: فيلم ثانٍ والأدوات وإعلانات Famoso', 'See more: a second film, the tools, the Famoso ads'],
   'more.sh': ['انظر المزيد: 7 مشاريع', 'See more: 7 projects'],
@@ -165,6 +166,31 @@ export const T = {
   'cl.4.h': ['ومجالك أنت؟', 'And your field?'],
   'cl.4.p': ['مطعم، متجر، مدرسة، عقار، تطبيق. ابعث الفكرة وأقول لك كيف أبدأ.', 'Restaurant, shop, school, property, app. Send the idea and I’ll tell you how I’d start.'],
   'cl.4.go': ['ابعث الفكرة', 'Send the idea'],
+
+  // the other reels for the first client, behind "see more"
+  'cl.m.h': ['نفس العميل، وثلاث أفكار مختلفة.', 'Same client, three different ideas.'],
+  'cl.m.p': [
+    'بعد ريل التدريب جهّزت لـ Emy Laser ثلاثة ريلات. الألوان والخط نفسها، ولكل ريل بدايته ورسوماته.',
+    'After the training reel I made three more for Emy Laser. The colours and type stay the same; each reel has its own opening and drawings.',
+  ],
+  'cl.5.n': ['عرض الـ 400 شيكل', 'The 400 shekel offer'],
+  'cl.5.f': ['إعلان عرض، 24 ثانية', 'Offer ad, 24 seconds'],
+  'cl.5.p': [
+    'كرت العرض يمتلئ سطراً بعد سطر مع كلامها: الجلسات والمتابعة وفحص InBody، ثم السعر.',
+    'The offer card fills line by line as she speaks: the sessions, the follow-up, the InBody check, then the price.',
+  ],
+  'cl.6.n': ['جلسة الاستشارة', 'The consultation'],
+  'cl.6.f': ['مشهد حواري، 39 ثانية', 'Two-person scene, 39 seconds'],
+  'cl.6.p': [
+    'يبدأ بألف جلسة بلا نتيجة، ثم قائمة تكتمل مع كلام الأخصائية: الشعر والبشرة والهرمونات، ومنها الخطة.',
+    'It opens on a thousand sessions with no result. Then a checklist fills as the specialist speaks: hair, skin, hormones, and the plan that follows.',
+  ],
+  'cl.7.n': ['بكيجات الليزر', 'The laser packages'],
+  'cl.7.f': ['مقارنة أسعار، 37 ثانية', 'Price comparison, 37 seconds'],
+  'cl.7.p': [
+    'لكل بكيج كرت بعدد جلساته وسعره، والسعر القديم مشطوب. وفي الآخر الثلاثة جنب بعض.',
+    'Each package gets a card with its sessions and price, the old price struck out. At the end, all three sit side by side.',
+  ],
 
   // ───────── montage
   'ed.h': ['غرفة معتمة وضوء واحد. والباقي مونتاج.', 'One dark room, one light. The rest is the edit.'],

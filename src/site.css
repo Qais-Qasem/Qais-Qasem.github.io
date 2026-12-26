@@ -282,6 +282,13 @@ mark::before{content:"";position:absolute;z-index:-1;inset:.04em -.17em -.13em;b
   .cl-you .empty strong{flex:none;margin-bottom:0}
   .cl-you .empty em{flex:none;margin-inline-start:auto}
 }
+/* more reels for one client: a note on the first column, three prints on the other three */
+.cl-more{--cg:clamp(20px,2.6vw,42px);display:grid;grid-template-columns:minmax(0,calc((100% - 3*var(--cg))/4)) minmax(0,1fr);gap:var(--cg);margin-top:clamp(48px,5vw,84px);align-items:start}
+.cl-more .cl-row{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:0}
+.cl-note h3{font-size:clamp(1.4rem,1.1rem + .75vw,1.75rem);font-weight:900;line-height:1.35}
+.cl-note p{margin-top:14px;color:var(--ink-2)}
+@media (max-width:1080px){.cl-more{grid-template-columns:minmax(0,1fr)}.cl-note{max-width:60ch}}
+@media (max-width:1080px) and (min-width:641px){.cl-more .cl-row{max-width:760px}}
 .hush{font-weight:600;font-size:1rem;text-decoration-color:var(--rule)}
 .hush .ic{width:17px;height:17px}
 .hush .ic+.ic,.hush[aria-pressed=true] .ic{display:none}
