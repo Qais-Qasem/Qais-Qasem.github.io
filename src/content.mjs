@@ -45,7 +45,7 @@ export const T = {
   // ───────── what each "see more" strip opens
   'more.less': ['إظهار أقل', 'Show less'],
   'more.ed': ['انظر المزيد: أرقام المونتاج والريل كامل', 'See more: the edit’s numbers and the full reel'],
-  'more.cl': ['انظر المزيد: 3 ريلات أخرى لـ Emy Laser', 'See more: 3 more reels for Emy Laser'],
+  'more.cl': ['انظر المزيد: 8 ريلات أخرى لـ Emy Laser وTersus', 'See more: 8 more reels for Emy Laser and Tersus'],
   'more.mw': ['انظر المزيد: ما نقلته إلى المونتاج والبوت', 'See more: what I carried into editing and bots'],
   'more.fm': ['انظر المزيد: فيلم ثانٍ والأدوات وإعلانات Famoso', 'See more: a second film, the tools, the Famoso ads'],
   'more.sh': ['انظر المزيد: 7 مشاريع', 'See more: 7 projects'],
@@ -190,6 +190,43 @@ export const T = {
   'cl.7.p': [
     'لكل بكيج كرت بعدد جلساته وسعره، والسعر القديم مشطوب. وفي الآخر الثلاثة جنب بعض.',
     'Each package gets a card with its sessions and price, the old price struck out. At the end, all three sit side by side.',
+  ],
+
+  // the five teasers for the fourth client, behind the same "see more"
+  'cl.t.h': ['خمسة تشويقات قبل الإطلاق.', 'Five teasers before the launch.'],
+  'cl.t.p': [
+    'خمسة إعلانات قصيرة تسبق نزول منتجات Tersus في فلسطين. كل واحد ينتهي بعبوة مموّهة، فيبقى السؤال: ما هي؟',
+    'Five short ads ahead of the Tersus launch in Palestine. Each one ends on a blurred bottle, so people are left asking what it is.',
+  ],
+  'cl.8.n': ['من الفراعنة إلى الزيتون', 'From Pharaohs to olive trees'],
+  'cl.8.f': ['قصة قصيرة، 23 ثانية', 'Short story, 23 seconds'],
+  'cl.8.p': [
+    'تبدأ بشخصية كليوباترا على النيل ثم تعود إلى اليوم. مشهد كليوباترا كله مولّد بالذكاء الاصطناعي، والصوت صوتها الحقيقي.',
+    'She opens as Cleopatra on the Nile, then comes back to today. The whole Cleopatra scene is AI-generated; the voice is her own.',
+  ],
+  'cl.9.n': ['خُد كل إشي. إلا هاد.', 'Take everything. Not this.'],
+  'cl.9.f': ['إعلان بلا حوار، 17 ثانية', 'No dialogue, 17 seconds'],
+  'cl.9.p': [
+    'يد بقفاز تأخذ المفتاح والخاتم والساعة، وهي تعطيها كلها. إلا شيئاً واحداً.',
+    'A gloved hand takes the key, the ring and the watch, and she gives them all up. Except one thing.',
+  ],
+  'cl.10.n': ['بشرتك بالشتا', 'Your skin in winter'],
+  'cl.10.f': ['سؤال وجواب، 15 ثانية', 'Question and answer, 15 seconds'],
+  'cl.10.p': [
+    'حوّل المونتاج المكان إلى ليلة مثلجة. تظهر المشكلة على بشرة حقيقية، ثم تضيء عبوة واحدة بين عشرات العبوات.',
+    'The edit turns the place into a snowy night. The problem shows on real skin, then one bottle lights up among dozens.',
+  ],
+  'cl.11.n': ['مين أنا؟', 'Who am I?'],
+  'cl.11.f': ['لغز، 16 ثانية', 'Riddle, 16 seconds'],
+  'cl.11.p': [
+    'المنتج يحكي عن نفسه ولا يقول اسمه، والمسبح ينتقل من شمس الصيف إلى جليد الشتاء.',
+    'The product talks about itself and never gives its name, while the pool goes from summer sun to winter ice.',
+  ],
+  'cl.12.n': ['على شو بتدوّر؟', 'What is she looking for?'],
+  'cl.12.f': ['إعلان بلا حوار، 16 ثانية', 'No dialogue, 16 seconds'],
+  'cl.12.p': [
+    'تفتّش السيارة والباب والحديقة، ومع كل مكان كلمتان على الشاشة. وفي الآخر تلقاه، ولا نراه نحن واضحاً.',
+    'She searches the car, the door and the garden, with a few words on screen each time. She finds it in the end, and we still don’t see it clearly.',
   ],
 
   // ───────── montage

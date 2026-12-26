@@ -184,6 +184,11 @@ export function page(lang, build) {
       <ul class="cl-row">${client(5, 'emy-offer')}${client(6, 'emy-consultation')}${client(7, 'emy-packages')}
       </ul>
     </div>
+    <div class="cl-more cl-five x">
+      <div class="cl-note">${t('h3', 'cl.t.h')}${t('p', 'cl.t.p')}</div>
+      <ul class="cl-row">${client(8, 'tersus-egypt')}${client(9, 'tersus-thief')}${client(10, 'tersus-winter')}${client(11, 'tersus-pool')}${client(12, 'tersus-search')}
+      </ul>
+    </div>
     ${more('more.cl')}
     ${still('clients')}
   </div>
