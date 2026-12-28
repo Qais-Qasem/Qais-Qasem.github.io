@@ -153,7 +153,7 @@ export function page(lang, build) {
   <div class="wrap about-in">
     ${t('p', 'about.p', 'class="about-p"')}
     <dl class="facts">
-      ${[1, 2, 3, 4].map((i) => `<div>${t('dt', 'about.k' + i)}${t('dd', 'about.v' + i)}</div>`).join('\n      ')}
+      ${[1, 2, 3, 4, 5].map((i) => `<div>${t('dt', 'about.k' + i)}${t('dd', 'about.v' + i)}</div>`).join('\n      ')}
     </dl>
     ${t('p', 'about.note', 'class="note about-note"')}
   </div>
@@ -543,7 +543,8 @@ export function page(lang, build) {
   const boot = `(function(d,l){var q=l.search.match(/[?&]lang=(ar|en)/),h=d.documentElement;if(q&&q[1]!==h.lang&&/^http/.test(l.protocol)){l.replace((h.lang==='ar'?'en/':'../')+l.hash);return}var t;try{t=localStorage.getItem('theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';h.dataset.theme=t;h.classList.add('js');if(innerHeight>300)h.style.setProperty('--sh',innerHeight/100+'px');try{if(localStorage.getItem('motion')==='off')h.classList.add('calm','settled')}catch(e){}setTimeout(function(){h.classList.add('settled')},4000)})(document,location)`;
   const ld = JSON.stringify({
     '@context': 'https://schema.org', '@type': 'Person', name: 'Qais Qasem', alternateName: 'قيس قاسم', url: site, image: site + 'assets/img/og.jpg',
-    jobTitle: 'Data Scientist', email: 'mailto:' + LINKS.email, alumniOf: { '@type': 'CollegeOrUniversity', name: 'University of Petra' },
+    jobTitle: 'Data Scientist', email: 'mailto:' + LINKS.email, alumniOf: { '@type': 'CollegeOrUniversity', name: 'University of Petra', address: 'Amman, Jordan' },
+    areaServed: ['Palestine', 'Jordan', 'Gulf countries'],
     sameAs: [LINKS.github, LINKS.linkedin, LINKS.instagram, LINKS.tiktok, LINKS.youtube],
   });
   return `<!doctype html>
