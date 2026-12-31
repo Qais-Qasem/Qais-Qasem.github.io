@@ -4,6 +4,7 @@ import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { page } from './src/page.mjs';
+import { prices } from './src/prices.mjs';
 
 const root = dirname(fileURLToPath(import.meta.url));
 const at = (...p) => join(root, ...p);
@@ -15,6 +16,7 @@ const facts = existsSync(at('src/facts.json')) ? JSON.parse(readFileSync(at('src
 const build = {
   site: 'https://qais-qasem.github.io/',
   v: createHash('sha256').update(css + js).digest('hex').slice(0, 8),
+  base: css.slice(0, css.indexOf('[lang=ar] .only-en')),      // fonts, colours and plain elements, for the prices page
   finds: facts.finds || [],
   // set to true in src/facts.json once the PneuDx repository is public
   pneudx: !!facts.pneudx,
@@ -33,4 +35,8 @@ writeFileSync(at('assets/site.css'), css);
 writeFileSync(at('assets/js/site.js'), js);
 writeFileSync(at('index.html'), page('ar', build));
 writeFileSync(at('en/index.html'), page('en', build));
+for (const [L, d] of [['ar', 'prices'], ['en', 'en/prices']]) {
+  mkdirSync(at(d), { recursive: true });
+  writeFileSync(at(d, 'index.html'), prices(L, build));
+}
 console.log('built', build.v);

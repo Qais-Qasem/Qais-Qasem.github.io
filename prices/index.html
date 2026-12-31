@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' ; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<title>خدمات قيس قاسم وأسعارها</title><meta name="description" content="أسعار المونتاج وإعلانات الـ AI والوكيل الذكي وإدارة الصفحات. قيس قاسم، qiyas.ai">
+<link rel="canonical" href="https://qais-qasem.github.io/prices/"><link rel="alternate" hreflang="ar" href="https://qais-qasem.github.io/prices/"><link rel="alternate" hreflang="en" href="https://qais-qasem.github.io/en/prices/">
+<meta property="og:title" content="خدمات قيس قاسم وأسعارها"><meta property="og:description" content="أسعار المونتاج وإعلانات الـ AI والوكيل الذكي وإدارة الصفحات. قيس قاسم، qiyas.ai"><meta property="og:image" content="https://qais-qasem.github.io/assets/img/og.jpg"><meta property="og:url" content="https://qais-qasem.github.io/prices/">
+<link rel="icon" href="../assets/img/icon-32.png"><style>/* Qais Qasem, portfolio. Paper, ink and one ruler: the parts of the Qiyas.ai logo. */
+
+@font-face{font-family:Rubik;src:url(../assets/fonts/rubik-ar.woff2) format("woff2");font-weight:300 900;font-display:swap;unicode-range:U+0600-06FF,U+200C-200D,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:Rubik;src:url(../assets/fonts/rubik-la.woff2) format("woff2");font-weight:300 900;font-display:swap;unicode-range:U+0020-007E,U+00A0-00FF,U+0131,U+0152-0153,U+02BC,U+02C6,U+02DA,U+02DC,U+2013-2014,U+2018-201E,U+2020-2026,U+2030,U+2039-203A,U+2044,U+20AC,U+2122,U+2190-2193,U+2212,U+2215}
+@font-face{font-family:Hand;src:url(../assets/fonts/playpen-ar.woff2) format("woff2");font-weight:500;font-display:swap;unicode-range:U+0600-06FF,U+200C-200D,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:Hand;src:url(../assets/fonts/playpen-num.woff2) format("woff2");font-weight:500;font-display:swap;unicode-range:U+0020-0040,U+2013-2014}
+@font-face{font-family:Hand;src:url(../assets/fonts/playpen-la.woff2) format("woff2");font-weight:500;font-display:swap;unicode-range:U+0041-007E,U+00A0-00FF,U+2018-201E,U+2026}
+
+/* ───────── tokens ───────── */
+:root{
+  color-scheme:light;
+  --navy:#14213D;
+  --paper:#F6F1E4; --paper-2:#FFFDF6; --ink:#14213D; --ink-2:#4A5470;
+  --yellow:#F2CF55; --hl:#FFE14A; --red:#CC3B33; --red-text:#B3261E; --blue:#2B59C3;
+  --field:#F2CF55; --on-field:#14213D; --on-field-2:#38415C; --field-print:#FFFDF6;
+  --night:#14213D; --night-2:#1E2C4E; --on-night:#F6F1E4; --on-night-2:#BCC3D6;
+  --rule:rgb(20 33 61 / .2);
+  --shade:20 33 61;
+  --lift:0 1px 2px rgb(var(--shade) / .16), 4px 16px 26px -10px rgb(var(--shade) / .38);
+  --lift-2:0 1px 2px rgb(var(--shade) / .18), 8px 28px 44px -14px rgb(var(--shade) / .46);
+  --out:cubic-bezier(.23,1,.32,1); --inout:cubic-bezier(.77,0,.175,1);
+  --pad:max(clamp(20px,5vw,80px),env(safe-area-inset-left,0px),env(safe-area-inset-right,0px)); --gap:clamp(28px,4.6vw,76px); --sec:clamp(84px,9.6vw,150px);
+  --top-h:84px; --dir:1; --sh:1vh;
+}
+@supports (height:1svh){:root{--sh:1svh}}
+[dir=rtl]{--dir:-1}
+[data-theme=dark]{
+  color-scheme:dark;
+  --paper:#101828; --paper-2:#18233B; --ink:#F3EEDF; --ink-2:#B5BACB;
+  --yellow:#EFCC54; --hl:#F2CF55; --red:#E4574E; --red-text:#FF8A80; --blue:#8FAEFF;
+  --field:#1A2745; --on-field:#F3EEDF; --on-field-2:#C3C8D8; --field-print:#F3EEDF;
+  --night:#0B1120; --night-2:#16203A; --on-night:#F3EEDF; --on-night-2:#B5BACB;
+  --rule:rgb(243 238 223 / .2);
+  --shade:3 7 16;
+}
+
+/* ───────── base ───────── */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-tap-highlight-color:transparent;background:var(--paper);-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--top-h) + 12px);scrollbar-color:var(--ink-2) var(--paper)}
+body{margin:0;color:var(--ink);background:var(--paper) url(../assets/img/grain.png);font:400 clamp(1.0625rem,.98rem + .32vw,1.1875rem)/1.62 Rubik,"Segoe UI",Tahoma,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;caret-color:var(--red)}
+[lang=ar] body{line-height:1.85}
+h1,h2,h3,p,ul,ol,dl,dd,figure,fieldset,legend{margin:0;padding:0;border:0}
+ul,ol{list-style:none}
+img,video,canvas,svg{display:block;max-width:100%}
+img,video{height:auto}
+a{color:inherit}
+a,button,label,summary,input{touch-action:manipulation}
+button,input{font:inherit;color:inherit}
+button{background:none;border:0;padding:0;cursor:pointer;text-align:start}
+bdi.la{unicode-bidi:isolate}
+h2{font-size:clamp(2.15rem,1.1rem + 4.1vw,4.5rem);font-weight:900;line-height:1.08;letter-spacing:-.014em;text-wrap:balance}
+h3{font-size:clamp(1.35rem,1.1rem + 1vw,1.95rem);font-weight:800;line-height:1.22;letter-spacing:-.006em;text-wrap:balance}
+[lang=ar] h2{line-height:1.3;letter-spacing:0}
+[lang=ar] h3{line-height:1.45;letter-spacing:0}
+p,li,dd{text-wrap:pretty}
+.lead{font-size:clamp(1.15rem,1.02rem + .56vw,1.42rem);max-width:38em;color:var(--ink-2)}
+.fine{font-size:.94rem;color:var(--ink-2)}
+.wrap{max-width:1440px;margin-inline:auto;padding-inline:var(--pad)}
+section,footer{position:relative}
+section{padding-block:var(--sec)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip:not(:focus){opacity:0}
+.skip{position:fixed;z-index:99;top:10px;inset-inline-start:10px;padding:12px 18px;background:var(--navy);color:#fff;border-radius:6px;translate:0 -80px}
+.skip:focus{translate:none}
+:focus-visible{outline:3px solid var(--blue);outline-offset:4px;border-radius:5px}
+.hero :focus-visible,.qi :focus-visible{outline-color:var(--on-field)}
+.fm :focus-visible,.co :focus-visible,.player :focus-visible{outline-color:var(--yellow)}
+::selection{background:var(--navy);color:#FFE14A}
+[data-theme=dark] ::selection{background:#F2CF55;color:#14213D}
+
+.pr{--t:92px}
+.pr h1{font-size:clamp(2.7rem,1.3rem + 6vw,5.6rem);font-weight:900;line-height:1.14;letter-spacing:-.01em}
+.pr h2{font-size:clamp(1.9rem,1.2rem + 2.6vw,3.3rem)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px}
+.bar a{font-weight:600;text-underline-offset:5px;padding:10px 4px}
+.bar img{width:44px;height:44px;border-radius:50%}
+.bar .me{display:flex;gap:12px;align-items:center;text-decoration:none}
+.top{background:#F2CF55;color:#14213D}
+.top .wrap{padding-bottom:0}
+.top .in{padding-block:clamp(26px,5vw,64px) clamp(40px,6vw,76px);display:grid;gap:20px;justify-items:start}
+.top p{font-size:clamp(1.1rem,1rem + .5vw,1.35rem);max-width:34em}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.b{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:12px;font-weight:700;text-decoration:none;background:#14213D;color:#FFFDF6;transition:transform .16s cubic-bezier(.23,1,.32,1)}
+.b:active{transform:scale(.97)}
+.b.two{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.ticks{height:26px;background:repeating-linear-gradient(to right,#14213D 0 2px,transparent 2px 14px) 0 100%/100% 12px no-repeat,repeating-linear-gradient(to right,#14213D 0 2px,transparent 2px 70px) 0 100%/100% 26px no-repeat}
+.pr section{padding-block:clamp(52px,7vw,104px)}
+.hd{display:grid;gap:12px;margin-bottom:34px;max-width:44em}
+.hd p{color:var(--ink-2)}
+/* the price ruler: the longer the video, the further along the mark */
+.rl{display:grid;grid-template-columns:minmax(180px,1.1fr) repeat(3,1fr);border-top:3px solid var(--ink)}
+.rl+.rl{margin-top:34px}
+.rl .what{padding:22px 0;padding-inline-end:22px}
+.rl .what b{display:block;font-size:1.4rem;font-weight:800}
+.rl .what span{color:var(--ink-2);font-size:1rem}
+.st{position:relative;padding:30px 0 12px;padding-inline-start:16px;border-inline-start:3px solid var(--ink);background:repeating-linear-gradient(to right,var(--ink) 0 1.5px,transparent 1.5px 10%) 0 0/100% 11px no-repeat}
+.st b{display:block;font-size:clamp(2rem,1.2rem + 2.4vw,3.2rem);font-weight:900;line-height:1.1;font-variant-numeric:tabular-nums;direction:ltr;text-align:start}
+[dir=rtl] .st b{text-align:right}
+.st span{color:var(--ink-2)}
+.pack{display:inline-block;margin-top:30px;background:#FFE14A;color:#14213D;font-weight:700;padding:12px 20px;border-radius:4px;box-decoration-break:clone}
+.navy{background:#14213D;color:#F6F1E4}
+.navy .hd p,.navy .soft{color:#BCC3D6}
+.pl{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.pn{background:#1E2C4E;border-radius:16px;padding:clamp(22px,3vw,38px)}
+.pn.best{background:#F2CF55;color:#14213D}
+.pn h3{margin-bottom:12px}
+.pn .m{display:flex;flex-wrap:wrap;gap:4px 26px;margin-bottom:18px}
+.pn .m span{display:flex;align-items:baseline;gap:10px}
+.pn .m{flex-direction:column}
+.pn .m b{font-size:clamp(2.2rem,1.4rem + 2vw,3.2rem);font-weight:900;line-height:1.1;margin-inline-end:8px;direction:ltr;unicode-bidi:isolate}
+.pn li{padding:9px 0;padding-inline-start:30px;position:relative}
+.pn li::before{content:"";position:absolute;inset-inline-start:2px;top:1.15em;width:14px;height:7px;border:solid currentColor;border-width:0 0 3px 3px;rotate:-45deg}
+.nt{margin-top:22px}
+.ex{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);margin-top:clamp(40px,5vw,72px);align-items:start}
+.ex h3{margin-bottom:18px}
+.ph{background:#F6F1E4;color:#14213D;border-radius:18px;padding:18px;display:grid;gap:10px}
+.ph p{max-width:84%;padding:11px 16px;border-radius:16px;line-height:1.6;font-size:1.02rem}
+.ph .c{background:#fff;justify-self:start}.ph .a{background:#F2CF55;justify-self:end}
+.ph small{color:#4A5470}
+.ft dt{font-weight:800;font-size:1.2rem}.ft dd{color:#BCC3D6;margin-bottom:16px}
+.ly{display:grid;grid-template-columns:repeat(5,1fr);gap:0;counter-reset:l;margin-top:20px}
+.ly li{counter-increment:l;border-top:3px solid #F2CF55;padding:18px 0;padding-inline-end:20px;position:relative}
+.ly li::before{content:counter(l);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#F2CF55;color:#14213D;font-weight:900;margin-top:-38px;margin-bottom:10px}
+.ly b{display:block;font-size:1.12rem}.ly span{color:#BCC3D6;font-size:.98rem}
+.lyh{margin-top:clamp(44px,5vw,72px);margin-bottom:44px}
+.cm{width:100%;border-collapse:collapse}
+.cm th,.cm td{text-align:start;padding:16px 14px;border-bottom:1px solid var(--rule);vertical-align:top}
+.cm thead th{font-size:1.15rem;font-weight:800;border-bottom:3px solid var(--ink)}
+.cm th:first-child{padding-inline-start:0;font-weight:600}
+.cm td:last-child,.cm thead th:last-child{background:#FFF0AE;color:#14213D}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,80px)}
+.also li{padding:18px 0;border-bottom:1px solid var(--rule)}
+.also b{display:block;font-size:1.2rem;font-weight:800}.also em{font-style:normal;font-weight:700;color:var(--red-text);display:block}
+.sp li{counter-increment:s;display:flex;gap:16px;padding:14px 0;font-size:1.1rem}
+.sp{counter-reset:s}.sp li::before{content:counter(s);font-weight:900;font-size:1.9rem;line-height:1.2;min-width:1.1em}
+.end{background:#F2CF55;color:#14213D}
+.end .wrap{display:grid;gap:16px;justify-items:start}
+@media (max-width:860px){.pl,.ex,.two{grid-template-columns:1fr}.ly{grid-template-columns:1fr}.ly li{border-top:0;border-inline-start:3px solid #F2CF55;padding:0 0 24px;padding-inline-start:34px}.ly li::before{position:absolute;inset-inline-start:-20px;top:0;margin:0}
+ .rl{grid-template-columns:repeat(3,1fr)}.rl .what{grid-column:1/-1;padding-inline-end:0}.st{padding-inline-start:9px}.st span{font-size:.92rem}
+ .cm th,.cm td{padding:12px 8px;font-size:.96rem}}
+@page{size:A4;margin:0}
+@media print{html{font-size:10.5px}body{background:#F6F1E4!important;-webkit-print-color-adjust:exact;print-color-adjust:exact;font-size:12.4px}.noprint{display:none!important}
+ .pr h1{font-size:58px}.pr h2{font-size:31px}.pr h3{font-size:19px}.top p{font-size:15px}
+ .pr section{padding-block:30px}.wrap{padding-inline:46px}.hd{margin-bottom:20px;gap:6px}.rl,.pn,.ex,.ly,.cm tr,.two>div,.hd{break-inside:avoid}
+ .navy{break-before:page;min-height:297mm;padding-block:44px!important}.cmp{break-before:page;padding-top:50px!important}
+ .rl{grid-template-columns:minmax(150px,1.1fr) repeat(3,1fr)}.rl .what{grid-column:auto;padding:18px 0;padding-inline-end:16px}.rl+.rl{margin-top:16px}.st{padding-top:22px;padding-inline-start:14px}.st b{font-size:33px}
+ .pl,.ex,.two{grid-template-columns:1fr 1fr}.pn{padding:22px}.pn .m b{font-size:33px}.pn li{padding-block:5px}.ex{margin-top:30px}.lyh{margin:34px 0 36px}
+ .ly{grid-template-columns:repeat(5,1fr)}.ly li{border-inline-start:0;border-top:3px solid #F2CF55;padding:18px 0 0;padding-inline-end:12px}.ly li::before{position:static;margin-top:-38px;margin-bottom:8px}
+ .top .in{padding-block:14px 44px}.pack{margin-top:18px}.cm th,.cm td{padding:14px 10px}.two{margin-top:10px}.end{break-inside:avoid;margin-top:40px}}
+</style></head>
+<body class="pr">
+<header class="top"><div class="wrap">
+  <div class="bar"><a class="me" href="../"><img src="../assets/img/logo-160.webp" alt="" width="44" height="44"><span>qiyas.ai</span></a><a class="noprint" href="../en/prices/" lang="en">English</a></div>
+  <div class="in"><h1>خدماتي وأسعاري</h1><p>كل رقم هون هو نفسه للكل. اختار اللي بيناسب شغلك، وإذا محتار احكيلي شو عندك وأنا بدلّك.</p><div class="go noprint"><a class="b" href="https://ig.me/m/qiyas.ai">احكي معي على Instagram</a><a class="b two" href="qais-qasem-prices-ar.pdf" download>نزّلها PDF</a></div></div></div>
+  <div class="ticks" aria-hidden="true"></div></header>
+<main>
+<section><div class="wrap"><div class="hd"><h2>المونتاج</h2><p>إنت بتبعت التصوير، وأنا برجّعلك فيديو جاهز للنشر. <span>(للفيديو الواحد بالدولار)</span></p></div>
+  <div class="rl"><div class="what"><b>بسيط</b><span>قص السكوت، كلام عالشاشة، وموسيقى</span></div><div class="st"><b>$25</b><span>لحد 30 ثانية</span></div><div class="st"><b>$40</b><span>لحد 60 ثانية</span></div><div class="st"><b>$60</b><span>لحد 90 ثانية</span></div></div><div class="rl"><div class="what"><b>احترافي</b><span>موشن جرافيك، كلام على توقيت الصوت، مؤثرات، وألوان هويتك</span></div><div class="st"><b>$80</b><span>لحد 30 ثانية</span></div><div class="st"><b>$120</b><span>لحد 60 ثانية</span></div><div class="st"><b>$180</b><span>لحد 90 ثانية</span></div></div><p class="pack">باقة 4 ريلات احترافية لحد 60 ثانية: 420 دولار بدل 480</p></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="hd"><h2>إعلان AI كامل</h2><p>بدون كاميرا ولا ممثلين. من الفكرة للمشاهد والصوت، ومنتجك هو البطل.</p></div><div class="rl"><div class="what"><b>إعلان مولّد</b><span>سيناريو، مشاهد، حركة، وصوت</span></div><div class="st"><b>$140</b><span>لحد 30 ثانية</span></div><div class="st"><b>$240</b><span>لحد 60 ثانية</span></div><div class="st"><b>$380</b><span>لحد 90 ثانية</span></div></div></div></section>
+<section class="navy"><div class="wrap"><div class="hd"><h2>وكيل ذكي لشغلك</h2><p>بيرد على زبائنك 24 ساعة بلهجتهم، بياخذ الطلب، وبيحجز الموعد. مش قائمة أزرار.</p></div>
+  <div class="pl"><div class="pn"><h3>وكيل ردود</h3><div class="m"><span><b>$350</b>للبناء، مرة وحدة</span><span><b>$60</b>بالشهر للمتابعة</span></div><ul><li>بيجاوب من معلومات شغلك</li><li>بياخذ الطلبات وبيرقّمها</li><li>بيبعتلك إشعار لما يحتاجك</li><li>بترد بدله وبتوقفه من تلفونك</li></ul></div><div class="pn best"><h3>وكيل كامل</h3><div class="m"><span><b>$600</b>للبناء، مرة وحدة</span><span><b>$90</b>بالشهر للمتابعة</span></div><ul><li>كل اللي بوكيل الردود</li><li>بيحجز المواعيد بدون تعارض</li><li>كل طلب وحجز بينزل بـ Google Sheets</li><li>لوحة تحكم على تلفونك وتقويم Google</li></ul></div></div>
+  <p class="nt soft">فروع كثير أو ربط مع نظام عندك؟ السعر بينحسب بعد مكالمة قصيرة، والمكالمة ببلاش.</p>
+  <div class="ex"><div><h3>كيف بيحكي مع مريض بعيادة أسنان</h3><div class="ph"><p class="c">عندي موعد خلع وخايف كثير من الإبرة</p><p class="a">سلامتك، كثير ناس عندها نفس الخوف. احكي للدكتور من أول الزيارة وبيشرحلك كل خطوة قبل ما يعملها. بتحب أحجزلك وقت؟</p><p class="c">اه الخميس 5</p><p class="a">الخميس الساعة 5 محجوز. فاضي 4:30 أو 5:30، أي واحد بيناسبك؟</p><small>مثال توضيحي</small></div></div>
+    <dl class="ft"><dt>عيادة</dt><dd>أسئلة الخدمات والدوام، والحجز حتى لو مسكّرين. ما بيشخّص وما بيوصف دواء.</dd><dt>مطعم</dt><dd>المنيو والتوصيل، وبياخذ الطلب والحجز.</dd><dt>متجر</dt><dd>المقاسات والتوفر والتوصيل، وكل طلب بجدول واحد.</dd></dl></div>
+  <h3 class="lyh">شو بيصير بكل رسالة</h3><ol class="ly"><li><b>بيفحصها</b><span>سبام أو حدا بيحاول يلعب عليه؟ بيوقف هون.</span></li><li><b>بيفهمها</b><span>لهجة، أغلاط كتابة، أو إنجليزي.</span></li><li><b>بيدوّر بمعلوماتك</b><span>الجواب من شغلك إنت.</span></li><li><b>بيفحص رده</b><span>سعر أو وعد مش موجود عندك ما بيطلع.</span></li><li><b>بيرد أو بيسألك</b><span>والحجز والطلب بينزلوا بالشيت.</span></li></ol></div></section>
+<section class="cmp"><div class="wrap"><div class="hd"><h2>ليش مش أداة جاهزة؟</h2><p>إذا كل اللي بدك إياه كلمة بالتعليقات بتبعت رابط، أداة زي ManyChat بتكفيك وأرخص. الوكيل للي زبونه بيسأل وبيحكي وبيحجز.</p></div>
+  <table class="cm"><thead><tr><th scope="col"></th><th scope="col">أداة جاهزة</th><th scope="col">وكيل من عندي</th></tr></thead><tbody><tr><th scope="row">مين بيركّبه وبيتابعه</th><td>إنت</td><td>أنا</td></tr><tr><th scope="row">الردود</th><td>مسارات بتبنيها، ومع AI بالخطط المدفوعة</td><td>محادثة من معلومات شغلك</td></tr><tr><th scope="row">سعر أو وعد غلط</th><td>بيرجع لإعداداتك</td><td>كل رد بينفحص قبل ما يطلع</td></tr><tr><th scope="row">السعر</th><td>أرخص بالشهر</td><td>بناء ومتابعة</td></tr></tbody></table></div></section>
+<section style="padding-top:0"><div class="wrap two"><div><h2>كمان بعمل</h2><ul class="also"><li><b>إدارة صفحة</b><em>من 350 دولار بالشهر</em>خطة محتوى ونشر وتحليل أرقام. بتزيد حسب عدد الفيديوهات.</li><li><b>تعلم آلة وتحليل بيانات</b><em>من 300 دولار للمشروع الصغير</em>حسب البيانات والمطلوب.</li></ul></div>
+  <div><h2>كيف بنبدأ</h2><ol class="sp"><li>بتحكيلي شو شغلك وشو بدك</li><li>مكالمة قصيرة ببلاش، أو بتبعت التفاصيل كتابة</li><li>بأكدلك السعر وموعد التسليم وطريقة الدفع قبل ما أبلّش</li></ol></div></div></section>
+</main>
+<footer class="end"><section style="padding-block:44px"><div class="wrap"><p style="font-weight:700">قيس قاسم، علم بيانات وذكاء اصطناعي. بشتغل مع كل مناطق فلسطين والأردن والخليج.</p><p><bdi>Instagram: @qiyas.ai</bdi> · <bdi>qais-qasem.github.io</bdi></p><p class="fine" style="color:#38415C">الأسعار من 31/12/2026. 100 دولار حوالي 71 دينار أردني.</p><a class="b noprint" href="https://ig.me/m/qiyas.ai">احكي معي على Instagram</a></div></section></footer>
+</body></html>
