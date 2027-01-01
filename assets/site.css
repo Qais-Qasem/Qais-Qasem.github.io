@@ -604,6 +604,8 @@ button.shotp{width:100%;cursor:zoom-in;transition:rotate .25s var(--out),transfo
 .li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px 28px;align-items:center;margin-top:clamp(64px,7vw,112px);padding:clamp(24px,2.6vw,40px);background:var(--paper-2);box-shadow:var(--lift);text-decoration:none;transition:transform .25s var(--out),box-shadow .25s var(--out)}
 .li>.ic{color:#0A66C2}
 [data-theme=dark] .li>.ic{color:#8FB8F0}
+.li.nb{color:var(--ink)}
+.li.nb>.ic{color:var(--red)}
 .li strong,.li>span:not(.btn)>span{display:block}
 .li strong{font-size:1.4rem;font-weight:800;line-height:1.5}
 .li>span:not(.btn)>span{color:var(--ink-2)}

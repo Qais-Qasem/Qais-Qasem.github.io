@@ -327,6 +327,7 @@ export function page(lang, build) {
       </ol>
     </div>
   </div>
+  <div class="wrap"><a class="li nb" id="nabih" href="${LINKS.nabih}" ${ext}>${icon('instagram', 40)}<span>${t('strong', 'ag.nb.h')}${t('span', 'ag.nb.p')}</span><span class="btn">${icon('instagram', 20)}${t('span', 'ag.nb.go')}</span></a></div>
 </section>
 
 <section class="pr" id="projects">

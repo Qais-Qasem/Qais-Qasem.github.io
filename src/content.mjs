@@ -8,6 +8,7 @@ export const LINKS = {
   github: 'https://github.com/Qais-Qasem',
   linkedin: 'https://www.linkedin.com/in/qais-qasem-6857062a6/',
   instagram: 'https://www.instagram.com/qiyas.ai/',
+  nabih: 'https://ig.me/m/qiyas.ai',
   tiktok: 'https://www.tiktok.com/@qiyas_ai',
   youtube: 'https://www.youtube.com/@qiyas_ai',
   yalla: 'https://yalla-wassel-hackatho.vercel.app',
@@ -339,6 +340,13 @@ export const T = {
     'نفس البوت بيزبط لمطعم بياخذ طلبات، أو متجر بينسأل عن المقاسات، أو شركة شحن بتتابع الطرود.',
     'The same bot works for a restaurant taking orders, a shop that keeps getting asked about sizes, or a courier tracking parcels.',
   ],
+
+  'ag.nb.h': ['احكي مع نبيه', 'Talk to Nabih'],
+  'ag.nb.p': [
+    'نبيه هو الـ AI Agent اللي بيرد على رسائل صفحتي. اسأله، ابعتله فويس، أو احجز معي مكالمة.',
+    'Nabih is the AI agent that answers my page’s messages. Ask it something, send a voice note, or book a call with me.',
+  ],
+  'ag.nb.go': ['جرّبه على Instagram', 'Try it on Instagram'],
 
   // ───────── projects
   'pr.h': ['مشاريع اشتغلت عليها', 'Projects I’ve worked on'],
